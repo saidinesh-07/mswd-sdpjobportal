@@ -24,7 +24,7 @@ const JobDetails = () => {
 
   return (
     <div className='max-w-screen-2xl container mx-auto xl:px-24 px-4'>
-        <PageHeader title={"Single Job Page"} path = {"single job"}/>
+        <PageHeader title={"Apply here to enlighten your skills !!"} path = {"single job"}/>
         <h2>JobDetails : {id}</h2>
         <h1>{job.jobTitle}</h1>
         <button className='bg-blue px-8 py-2 text-white' onClick={handleApply}>Apply now</button>
